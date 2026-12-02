@@ -20,9 +20,9 @@ Get the latest PKG from the [Releases](https://github.com/Ayoub-BLM/PS4_Plugins_
 
 ### Install from USB
 
-1. Format a USB drive as exFAT or FAT32 and copy the `.pkg` file to its root folder.
+1. Format a USB drive as exFAT or FAT32 and copy the `.pkg` file to usb.
 2. Plug the drive into the console.
-3. Install the PKG with a homebrew PKG installer that can read from USB.
+3. Install the PKG from Package Installer.
 
 ### Requirements
 
